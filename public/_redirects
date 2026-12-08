@@ -1,0 +1,26 @@
+# Legacy static pages → new routes
+/index.html            /                                   301
+/enterprise-ai.html    /solutions/enterprise-ai            301
+/enterprise-ai         /solutions/enterprise-ai            301
+/software.html         /solutions/software-engineering     301
+/software              /solutions/software-engineering     301
+/automation.html       /solutions/business-automation      301
+/automation            /solutions/business-automation      301
+/cloud.html            /solutions/cloud-infrastructure     301
+/cloud                 /solutions/cloud-infrastructure     301
+/managed-it.html       /solutions/managed-technology       301
+/managed-it            /solutions/managed-technology       301
+/consulting.html       /solutions#consulting               301
+/consulting            /solutions#consulting               301
+/company.html          /about                              301
+/company               /about                              301
+/platform.html         /platform                           301
+/contact.html          /contact                            301
+/privacy.html          /legal/privacy                      301
+/privacy               /legal/privacy                      301
+/terms.html            /legal/terms                        301
+/terms                 /legal/terms                        301
+
+# Client-rendered sub-routes of the demo and portal
+/demo/*                /demo                               200
+/portal/*              /portal                             200
